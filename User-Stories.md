@@ -4,7 +4,7 @@
 **As a logged-in user, I want to be able to create new posts.**  
 When I'm on the /new-post page:  
 - I can write and submit a new post.  
-- So that I can share my thoughts, updates, and media with my followers.
+- So that I can share my thoughts, updates, and media.
 
 ## Viewing Posts
 **As a logged-in or logged-out user, I want to be able to view a selection of the most recent posts.**  
