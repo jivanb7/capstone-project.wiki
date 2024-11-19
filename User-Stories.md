@@ -42,10 +42,10 @@ When I'm on the /posts/:id page:
 **As a logged-in user, I want to be able to edit my comments by clicking an Edit button associated with my comment.**  
 When I'm on the /posts/:id page:  
 - I can click "Edit" to make permanent changes to comments I have posted.  
-- So that I can correct or improve my comments if needed.
+- So that I can correct or improve my comments.
 
 ## Deleting Comments
 **As a logged-in user, I want to be able to delete my comments by clicking a Delete button associated with my comment.**  
 When I'm on the /posts/:id page:  
 - I can click "Delete" to permanently delete a comment I have posted.  
-- So that when I realize I shouldn't have said something, I can easily remove it.
+- So I can delete something I do not want to be publicly said anymore.
