@@ -11,6 +11,7 @@
     Logged-in users can create, view, edit, and delete reviews and ratings for restaurants and menu items.
 
 Partial CRUD Features
+
 4. Order History
 
     Logged-in users can view and update their past order details.
