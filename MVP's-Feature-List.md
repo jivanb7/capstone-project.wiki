@@ -1,8 +1,7 @@
 # FULL CRUD
 
 ## 1. Placing Orders
-
-    Logged-in users can create, view, edit, and delete their orders.
+Logged-in users can create, view, edit, and delete their orders.
 
 ## 2. Payment Management
 
