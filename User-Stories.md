@@ -13,7 +13,7 @@ When I'm on the /posts page:
 
 ## Updating Posts
 **As a logged-in user, I want to be able to edit my posts by clicking an Edit button.**  
-When I'm on the /posts, /posts/:id, or /users/:id/posts pages:  
+When I'm on the /posts, /posts/:id, or /users/:id/posts  
 - I can click "Edit" to make permanent changes to posts I have posted.  
 - So that I can fix any errors or make updates to my posts.
 
