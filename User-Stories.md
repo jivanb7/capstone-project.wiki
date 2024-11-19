@@ -12,7 +12,7 @@ When I'm on the /posts page:
 - I can view the ten most recent posts from users I follow and other trending posts.  
 
 ## Updating Posts
-**As a logged-in user, I want to be able to edit my posts by clicking an Edit button associated with the post anywhere that post appears.**  
+**As a logged-in user, I want to be able to edit my posts by clicking an Edit button.**  
 When I'm on the /posts, /posts/:id, or /users/:id/posts pages:  
 - I can click "Edit" to make permanent changes to posts I have posted.  
 - So that I can fix any errors or make updates to my posts.
