@@ -7,7 +7,7 @@ Users can create, view, edit, and delete their orders.
 Logged-in users can create, view, edit, and delete their payment methods.
 
 ## 3. Review & Ratings
-Logged-in users can create, view, edit, and delete reviews and ratings for restaurant and menu items.
+Logged-in users can create, view, edit, and delete reviews and ratings for menu items.
 
 ## 4. Order History
 Logged-in users can view and update their past order details to reorder.
