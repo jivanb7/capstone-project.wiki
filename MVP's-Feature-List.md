@@ -1,5 +1,6 @@
+# Project Name : FeedWave
 ## 1. Post Creation
-Users can create, view, edit, and delete their posts (text, images, videos).
+Users can create, view, edit, and delete their posts.
 
 ## 2. Commenting
 Users can create, view, edit, and delete comments on posts.
