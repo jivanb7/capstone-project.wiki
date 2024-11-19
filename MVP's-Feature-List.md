@@ -1,16 +1,14 @@
-# FULL CRUD
+## 1. Post Creation
+Users can create, view, edit, and delete their posts (text, images, videos).
 
-## 1. Placing Orders
-Users can create, view, edit, and delete their orders.
+## 2. Commenting
+Users can create, view, edit, and delete comments on posts.
 
-## 2. Payment Management
-Logged-in users can create, view, edit, and delete their payment methods.
+## 3. Likes
+Users can like to posts and comments (create/read/delete).
 
-## 3. Review & Ratings
-Logged-in users can create, view, edit, and delete reviews and ratings for menu items.
+## 4. Follow / UnFollow 
+Users can follow or unfollow other users (create/read/delete).
 
-## 4. Order History
-Logged-in users can view and update their past order details to reorder.
-
-## 5. Cart Management
-Logged-in users can view and update the items in their cart.
+## 5. Share Post
+Users can share post with other users they follow, and delete a shared post from recipient's feed (create/read/delete).
