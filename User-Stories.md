@@ -9,11 +9,12 @@ When I'm on the /new-post page:
 ## Viewing Posts
 **As a logged-in or logged-out user, I want to be able to view a selection of the most recent posts.**  
 When I'm on the /posts page:  
-- I can view the ten most recent posts from users I follow and other trending posts.  
+- I can view the ten most recent posts from users I follow and other trending posts as a logged-in user.
+- As a logged-out user, I will see a random selection of posts.  
 
 ## Updating Posts
 **As a logged-in user, I want to be able to edit my posts by clicking an Edit button.**  
-When I'm on the /posts, /posts/:id, or /users/:id/posts  
+When I'm on the /posts, /posts/:id, or /users/:id/posts pages:
 - I can click "Edit" to make permanent changes to posts I have posted.  
 - So that I can fix any errors or make updates to my posts.
 
@@ -35,7 +36,7 @@ When I'm on the /posts/:id page:
 **As a logged-in or logged-out user, I want to be able to view a selection of the most recent comments on a post.**  
 When I'm on the /posts/:id page:  
 - I can see a list of the most recent comments under a post.  
-- So that I can read and engage with others' reactions and thoughts on the post.
+- So that I can read and engage with others' reactions and thoughts on the post as a logged-in user.
 
 ## Updating Comments
 **As a logged-in user, I want to be able to edit my comments by clicking an Edit button associated with my comment.**  
