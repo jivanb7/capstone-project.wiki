@@ -10,7 +10,6 @@ When I'm on the /new-post page:
 **As a logged-in or logged-out user, I want to be able to view a selection of the most recent posts.**  
 When I'm on the /posts page:  
 - I can view the ten most recent posts from users I follow and other trending posts.  
-- So that I can stay updated on the latest content and interact with the community.
 
 ## Updating Posts
 **As a logged-in user, I want to be able to edit my posts by clicking an Edit button associated with the post anywhere that post appears.**  
