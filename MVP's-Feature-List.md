@@ -1,4 +1,4 @@
-# Project Name : FeedWave
+# Project Name : FeedMe
 ## 1. Post Creation
 Users can create, view, edit, and delete their posts.
 
