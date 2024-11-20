@@ -1,5 +1,5 @@
 # Project Name : FeedMe
-## 1. Post Creation
+## 1. Post
 Users can create, view, edit, and delete their posts.
 
 ## 2. Commenting
